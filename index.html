@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth scroll-pt-20">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jorge Duque</title>
+    <!-- 1. El CDN de Tailwind primero -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- 2. Tu JavaScript con 'defer' para que cargue bien -->
+    <script src="script.js" defer></script>
+    <script src="https://kit.fontawesome.com/c8f09b265b.js" crossorigin="anonymous"></script>
+    <!-- 3. Tu CSS propio al final (solo para cosas muy específicas que no tenga Tailwind) -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="bg-[#1E201E] font-sans text-[#F5F5F5] m-4 container max-w-5xl mx-auto px-6 py-10">
+    <div>
+        <p class="font-bold pb-3">Bulk PDF Report Manager</p>
+        <p class="pb-6 text-justify">Mass upload, preview and filter compressed report archives. Upload a .zip or .rar and the system extracts, stores and lists every PDF inside.</p>
+        <div class="flex flex-col items-center border border-2 border-dotted p-[30px]">
+            <i class="w-8 h-8 fa-solid fa-arrow-up-from-bracket"></i>
+            <p class="py-3">Drag a .zip or .rar file here, or</p>
+            <!-- Input oculto -->
+  <input type="file" id="fileInput" accept=".zip,.rar" class="hidden" />
+
+  <!-- Botón que activa el input mediante JS -->
+  <button onclick="document.getElementById('fileInput').click()" class="rounded-lg border border-white bg-transparent px-4 py-2 text-sm text-white transition-colors hover:bg-white/10">
+    Choose file
+  </button>
+            <button type="button" class="border-2 rounded-xl py-3 px-2">Choose file</button>
+        </div>
+        <div>
+
+        </div>
+    </div>    
+</body>
+</html>
